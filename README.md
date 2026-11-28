@@ -6,10 +6,22 @@ Ward-Beck Systems sub-assembly SA14-141. A circuit-board assembly used inside mo
 
 [M5201](https://wardbecksystems.github.io/WBSps.ca/PAGES/M5201.html)
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [1986 - M5201 - 14-141-02-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5201/1986%20-%20M5201%20-%2014-141-02-001.jpg)
-- [1986 - M5201 - 14-141-06-001 - DRIVER COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5201/1986%20-%20M5201%20-%2014-141-06-001%20-%20DRIVER%20COMPONENT%20LAYOUT.jpg)
+Drawing numbers read `14-141-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-141 | 14-141-02-001 (schematic) · 14-141-06-001 (component layout) | M5201 |
+
+### SA14-141
+
+- [1986 - M5201 - 14-141-02-001.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-141-02-001.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- B14-141-02-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- B14-141-02-001.jpg · `RECOVERY.WBSPS-RAW-Photos`
+- [1986 - M5201 - 14-141-06-001 - DRIVER COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-141-06-001%20-%20DRIVER%20COMPONENT%20LAYOUT.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- B14-141-06-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- B14-141-06-001.jpg · `RECOVERY.WBSPS-RAW-Photos`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
