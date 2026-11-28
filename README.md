@@ -22,10 +22,10 @@ Drawing numbers read `14-141-tt-sss`: tt the kind of drawing (02 schematic, 06 c
 
 ### SA14-141
 
-- [1986 - M5201 - 14-141-02-001.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-141-02-001.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- [1986 - M5201 - [DWG 14-141-02-001].jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%20%5BDWG%2014-141-02-001%5D.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
 - B14-141-02-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
 - B14-141-02-001.jpg · `RECOVERY.WBSPS-RAW-Photos`
-- [1986 - M5201 - 14-141-06-001 - DRIVER COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-141-06-001%20-%20DRIVER%20COMPONENT%20LAYOUT.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- [1986 - M5201 - [DWG 14-141-06-001] - DRIVER COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%20%5BDWG%2014-141-06-001%5D%20-%20DRIVER%20COMPONENT%20LAYOUT.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
 - B14-141-06-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
 - B14-141-06-001.jpg · `RECOVERY.WBSPS-RAW-Photos`
 
